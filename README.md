@@ -2,6 +2,15 @@
 
 ## Đề tài: Ảnh hưởng của quy mô mạng lưới đến hiện tượng "ăn theo" (Free-riding) và duy trì hàng hóa công trong DAO
 
+## Link
+
+- **GitHub Repository:** https://github.com/helilanguyen110405-ship-it/DAO_FreeRiding_BTL
+- **Live Demo (Streamlit Cloud):** https://daofreeridingbtl-bclnlgoywuewjkbjvmpuhv.streamlit.app/
+
+Bạn có thể truy cập Dashboard trực tuyến để xem kết quả mô phỏng
+ảnh hưởng của quy mô mạng lưới đến hiện tượng Free-riding trong DAO,
+đồng thời so sánh hai kịch bản Baseline và Penalty.
+
 > **Mục tiêu:** Nghiên cứu mối quan hệ giữa quy mô mạng lưới DAO, hành vi đóng góp của thành viên và khả năng duy trì quỹ hàng hóa công thông qua mô phỏng tác nhân (Agent-Based Modeling), Smart Contract và Dashboard trực quan hóa dữ liệu.
 
 ---
